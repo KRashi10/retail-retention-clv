@@ -90,7 +90,7 @@ E-commerce businesses generate vast transaction logs, but raw records rarely sho
 
 ## 🎯 Customer Segments & Strategic Playbook
 
-![Customer Count and Revenue Share by Segment](images/CustCntandRevBySeg.png)
+![Customer Count and Revenue Share by Segment](images/customer_count_revenue_segmentation.png)
 
 | Segment | % Customers | % Revenue | Average Recency | Recommended Marketing Strategy |
 | :--- | :---: | :---: | :---: | :--- |
@@ -105,13 +105,13 @@ E-commerce businesses generate vast transaction logs, but raw records rarely sho
 ## 📈 Dashboard Previews
 
 ### Page 1: Executive Sales & RFM Overview
-![Executive Sales & RFM Overview](images/RDA_CS_1.png)
+![Executive Sales & RFM Overview](images/RR&CA_1.png)
 
 ### Page 2: Churn Risk & 12-Month CLV Deep Dive
-![Churn Risk & 12-Month CLV Deep Dive](images/RDA_CS_2.png)
+![Churn Risk & 12-Month CLV Deep Dive](images/RR&CA_2.png)
 
 ### Page 3: At-Risk Win-Back A/B Test & Product Bundles
-![At-Risk Win-Back A/B Test & Product Bundles](images/RDA_CS_3.png)
+![At-Risk Win-Back A/B Test & Product Bundles](images/RR&CA_3.png)
 
 ---
 
