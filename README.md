@@ -90,7 +90,7 @@ E-commerce businesses generate vast transaction logs, but raw records rarely sho
 
 ## 🎯 Customer Segments & Strategic Playbook
 
-![Customer Count and Revenue Share by Segment](customer_count_revenue_segmentation.png)
+![Customer Count and Revenue Share by Segment](Images/customer_count_revenue_segmentation.png)
 
 | Segment | % Customers | % Revenue | Average Recency | Recommended Marketing Strategy |
 | :--- | :---: | :---: | :---: | :--- |
@@ -105,13 +105,13 @@ E-commerce businesses generate vast transaction logs, but raw records rarely sho
 ## 📈 Dashboard Previews
 
 ### Page 1: Executive Sales & RFM Overview
-![Executive Sales & RFM Overview](RR&CA_1.png)
+![Executive Sales & RFM Overview](Images/RR&CA_1.png)
 
 ### Page 2: Churn Risk & 12-Month CLV Deep Dive
-![Churn Risk & 12-Month CLV Deep Dive](RR&CA_2.png)
+![Churn Risk & 12-Month CLV Deep Dive](Images/RR&CA_2.png)
 
 ### Page 3: At-Risk Win-Back A/B Test & Product Bundles
-![At-Risk Win-Back A/B Test & Product Bundles](RR&CA_3.png)
+![At-Risk Win-Back A/B Test & Product Bundles](Images/RR&CA_3.png)
 
 ---
 
@@ -127,16 +127,16 @@ E-commerce businesses generate vast transaction logs, but raw records rarely sho
 
 ```text
 retail-retention-clv/
-├── notebooks/
+├── Notebooks/
 │   └── Retail_Retention_&_CLV_Analytics.ipynb
-├── powerbi/
+├── Power BI/
 │   └── Retail_Retention_&_CLV_Analytics_Dashboard.pbix
-├── data/
+├── Data/
 │   ├── clean_sales.zip              # Compressed (>25 MB); unzip for clean_sales.csv
 │   ├── customer_rfm_clv_segments.csv
 │   ├── ab_test_at_risk.csv
 │   └── market_basket_rules.csv
-├── images/
+├── Images/
 │   ├── RR&CA_1.png
 │   ├── RR&CA_2.png
 │   ├── RR&CA_3.png
@@ -156,7 +156,7 @@ retail-retention-clv/
 
 #### Option 1: Google Colab (Recommended)
 
-1. Click the Retail_Retention_&_CLV_Analytics.ipynb file in this repository.
+1. Click the Notebooks/Retail_Retention_&_CLV_Analytics.ipynb file in this repository.
    
 2. Click the Open in Colab badge at the top of the notebook (or download and upload the .ipynb file to Google Colab).
 
@@ -231,6 +231,6 @@ jupyter notebook
 
 ### 2. Interactive Dashboard (.pbix)
 
-1. Download Retail_Retention_&_CLV_Analytics_Dashboard.pbix from this repository.
+1. Download Power BI/Retail_Retention_&_CLV_Analytics_Dashboard.pbix from this repository.
    
 2. Open it in Power BI Desktop (Windows) to interact with all 3 report pages, slicers, and DAX measures.
