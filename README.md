@@ -229,7 +229,7 @@ jupyter notebook
 
 ---
 
-### 1. Interactive Dashboard (.pbix)
+### 2. Interactive Dashboard (.pbix)
 
 1. Download Retail_Retention_&_CLV_Analytics_Dashboard.pbix from this repository.
    
