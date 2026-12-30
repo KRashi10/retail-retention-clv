@@ -132,7 +132,7 @@ retail-retention-clv/
 ├── powerbi/
 │   └── Retail_Retention_&_CLV_Analytics_Dashboard.pbix
 ├── data/
-│   ├── clean_sales.csv
+│   ├── clean_sales.zip              # Compressed (>25 MB); unzip for clean_sales.csv
 │   ├── customer_rfm_clv_segments.csv
 │   ├── ab_test_at_risk.csv
 │   └── market_basket_rules.csv
