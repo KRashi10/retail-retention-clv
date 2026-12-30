@@ -90,7 +90,7 @@ E-commerce businesses generate vast transaction logs, but raw records rarely sho
 
 ## 🎯 Customer Segments & Strategic Playbook
 
-![Customer Count and Revenue Share by Segment](images/customer_count_revenue_segmentation.png)
+![Customer Count and Revenue Share by Segment](customer_count_revenue_segmentation.png)
 
 | Segment | % Customers | % Revenue | Average Recency | Recommended Marketing Strategy |
 | :--- | :---: | :---: | :---: | :--- |
@@ -105,13 +105,13 @@ E-commerce businesses generate vast transaction logs, but raw records rarely sho
 ## 📈 Dashboard Previews
 
 ### Page 1: Executive Sales & RFM Overview
-![Executive Sales & RFM Overview](images/RR&CA_1.png)
+![Executive Sales & RFM Overview](RR&CA_1.png)
 
 ### Page 2: Churn Risk & 12-Month CLV Deep Dive
-![Churn Risk & 12-Month CLV Deep Dive](images/RR&CA_2.png)
+![Churn Risk & 12-Month CLV Deep Dive](RR&CA_2.png)
 
 ### Page 3: At-Risk Win-Back A/B Test & Product Bundles
-![At-Risk Win-Back A/B Test & Product Bundles](images/RR&CA_3.png)
+![At-Risk Win-Back A/B Test & Product Bundles](RR&CA_3.png)
 
 ---
 
@@ -128,21 +128,21 @@ E-commerce businesses generate vast transaction logs, but raw records rarely sho
 ```text
 retail-retention-clv/
 ├── notebooks/
-│   └── Retail_Data_Analysis_and_Customer_Segmentation.ipynb
+│   └── Retail_Retention_&_CLV_Analytics.ipynb
 ├── powerbi/
-│   └── Retail_Customer_Segmentation_Dashboard.pbix
+│   └── Retail_Retention_&_CLV_Analytics_Dashboard.pbix
 ├── data/
 │   ├── clean_sales.csv
 │   ├── customer_rfm_clv_segments.csv
 │   ├── ab_test_at_risk.csv
 │   └── market_basket_rules.csv
 ├── images/
-│   ├── RDA_CS_1.png
-│   ├── RDA_CS_2.png
-│   ├── RDA_CS_3.png
+│   ├── RR&CA_1.png
+│   ├── RR&CA_2.png
+│   ├── RR&CA_3.png
 │   ├── optimal_k.png
 │   ├── recency_vs_monetary_value.png
-│   ├── CustCntandRevBySeg.png
+│   ├── customer_count_revenue_segmentation.png
 │   └── monthly_customer_retention_rates.png
 ├── requirements.txt
 └── README.md
@@ -152,29 +152,31 @@ retail-retention-clv/
 
 ## 🚀 How to Run
 
-### Option 1: Google Colab (Recommended)
+### 1. Python Analysis & Modeling (`.ipynb`)
 
-1. Click the Retail_Data_Analysis_and_Customer_Segmentation.ipynb file in this repository.
+#### Option 1: Google Colab (Recommended)
+
+1. Click the Retail_Retention_&_CLV_Analytics.ipynb file in this repository.
    
 2. Click the Open in Colab badge at the top of the notebook (or download and upload the .ipynb file to Google Colab).
 
 3. Run all cells sequentially via Runtime > Run all. (Download the dataset from the link given in Dataset section, you will have to upload it when you run the first cell)
 
-### Option 2: Run Locally
+#### Option 2: Run Locally
 
 Run the following commands in your terminal (Command Prompt `cmd` or PowerShell on Windows, or Terminal on Mac/Linux)
 
 1. **Download the project from GitHub to your computer**:
 
 ```
-git clone [suspicious link removed]
+git clone https://github.com/KRashi10/retail-retention-clv.git
 
 ```
 
 2. **Move inside the newly downloaded project folder**:
 
 ```
-cd retail-customer-segmentation-rfm
+cd retail-retention-clv
 
 ```
 
@@ -209,7 +211,7 @@ source venv/bin/activate
 
 *(Once activated, you will see* *(venv)* *appear at the beginning of your terminal prompt line).*
 
-5. **Install the required libraries** (`pandas`, `matplotlib`, `seaborn`, etc.) using your `requirements.txt`:
+5. **Install the required libraries** (`pandas`, `matplotlib`, `seaborn`, `scikit-learn`, `lifetimes`, `mlxtend`, `statsmodels`, etc.) using your `requirements.txt`:
 
 ```
 pip install -r requirements.txt
@@ -226,3 +228,9 @@ jupyter notebook
 *(This automatically opens a tab in your web browser where you can open and run your* *.ipynb* *file locally).*
 
 ---
+
+### 1. Interactive Dashboard (.pbix)
+
+1. Download Retail_Retention_&_CLV_Analytics_Dashboard.pbix from this repository.
+   
+2. Open it in Power BI Desktop (Windows) to interact with all 3 report pages, slicers, and DAX measures.
